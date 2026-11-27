@@ -1,6 +1,6 @@
 {
   "schema_version": "1",
-  "data_as_of": "2026-09-23",
+  "data_as_of": "2026-11-27",
   "license": "CC0-1.0",
   "homepage": "https://github.com/jackburrus/awesome-breakthroughs",
   "sources": [
@@ -236,6 +236,45 @@
       "contamination_risk": "low",
       "notes": "Linked from the Optimization Constants related-sites list. Needs a Kaggle account.",
       "file": "sources/mathematics/cayleypy-pancake.yaml"
+    },
+    {
+      "id": "code-tables",
+      "name": "Code Tables (Markus Grassl)",
+      "url": "https://www.codetables.de/main.html",
+      "alt_urls": [
+        "https://www.codetables.de/BKLC/index.html",
+        "https://www.codetables.de/BKLC/BKLC.php?k=94&n=107&q=4"
+      ],
+      "maintainer": "Markus Grassl",
+      "description": "Tables of lower and upper bounds on minimum distance for linear and quantum codes, with constructions or literature references for individual parameters.",
+      "field": "mathematics",
+      "subfield": [
+        "coding-theory"
+      ],
+      "granularity": "record-table",
+      "size": {
+        "as_of": "2026-11-27",
+        "note": "The linear-code interface covers field sizes 2, 3, 4, 5, 7, 8 and 9, with different length limits by field."
+      },
+      "verification": [
+        "bound",
+        "review"
+      ],
+      "verifier_access": "none",
+      "status_tracking": "per-problem",
+      "submission": [
+        "email"
+      ],
+      "access": "open",
+      "last_checked": "2026-11-27",
+      "lifecycle": "stale",
+      "tractability": {
+        "level": "medium",
+        "rationale": "Some parameter sets have a gap between a known construction and an upper bound, and improved constructions can be checked."
+      },
+      "contamination_risk": "low",
+      "notes": "The maintainer invites improved codes and corrections by email. The query for length 107 and dimension 94 over GF(4) gives bounds 6 and 8 and a construction for the lower bound. The home page records a 2024-05-24 update to the quantum-code tables. The sampled linear-code page dates its construction to 2001-12-17 and its Brouwer bounds to 2007-02-13.",
+      "file": "sources/mathematics/code-tables.yaml"
     },
     {
       "id": "einstein-arena",
@@ -1679,19 +1718,6 @@
         "Which of these are stale."
       ],
       "file": "pending/classic-cs-record-tables.yaml"
-    },
-    {
-      "id": "code-tables",
-      "name": "Code Tables",
-      "url": "https://www.codetables.de/",
-      "field": "mathematics",
-      "reason": "Unchecked (U) in the research.",
-      "to_check": [
-        "That Markus Grassl still maintains the tables, and the date of the last update.",
-        "How new constructions are submitted."
-      ],
-      "notes": "Also linked from the Optimization Constants related-sites list.",
-      "file": "pending/code-tables.yaml"
     },
     {
       "id": "dream-challenges",
