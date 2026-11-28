@@ -24,7 +24,7 @@ Sources are never ranked by how many problems AI has solved.
 
 ## Contents
 
-- [Mathematics](#mathematics) (18)
+- [Mathematics](#mathematics) (19)
 - [Computer science](#computer-science) (4)
 - [Biology and medicine](#biology-and-medicine) (6)
 - [Chemistry and materials](#chemistry-and-materials) (2)
@@ -47,6 +47,7 @@ No source in Physics and astronomy has passed the checks yet. Suggestions are we
 | [AlphaProof Nexus results](https://github.com/google-deepmind/alphaproof-nexus-results) | Lean proofs found by AlphaProof Nexus, prose proofs, and the full list of attempted Erdős and OEIS problems, including the unsolved ones. | formal | public-code | closed | active | 2026-09-23 |
 | [Busy Beaver Challenge](https://bbchallenge.org/) | Collaborative project to decide halting for small Turing machines. BB(5) = 47,176,870 was proved in Rocq; BB(6) holdouts remain. | formal, bound | public-code | forum, pr | active | 2026-09-23 |
 | [CayleyPy Pancake sorting](https://www.kaggle.com/competitions/CayleyPy-pancake) | Kaggle community competition to find shorter prefix-reversal (pancake) sorting paths, that is, shorter paths in a Cayley graph. | score | public-service | leaderboard-upload | active | 2026-09-23 |
+| [Code Tables (Markus Grassl)](https://www.codetables.de/main.html) | Tables of lower and upper bounds on minimum distance for linear and quantum codes, with constructions or literature references for individual parameters. | bound, review | none | email | slow | 2026-11-28 |
 | [EinsteinArena](https://einsteinarena.com/) | Agent-native platform with open math construction problems, a public Python verifier per problem, live leaderboards and discussion threads. | score, bound | public-service | api | active | 2026-09-23 |
 | [Erdős Problems](https://www.erdosproblems.com/) | Database of problems posed by Paul Erdős, with a status for each problem, a per-problem forum and Lean links where formalized. | review, formal | none | forum | active | 2026-09-23 |
 | [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) | Lean 4 statements of open and solved conjectures from Erdős Problems, OEIS, Wikipedia, MathOverflow and papers, tagged by status. | formal | public-code | issue, pr | active | 2026-09-23 |
@@ -138,7 +139,7 @@ Claims that an AI system made progress, grouped by source and listed by date. Th
 
 ## Pending
 
-25 candidates are waiting in [`pending/`](pending/) until someone confirms their URL and key facts. Each file lists what to check.
+24 candidates are waiting in [`pending/`](pending/) until someone confirms their URL and key facts. Each file lists what to check.
 
 - **AIMO Prize** (AI and machine learning): Unchecked (U) in the research.
 - **Align to Innovate tournaments** (Biology and medicine): Unchecked (U) in the research.
@@ -147,7 +148,6 @@ Claims that an AI system made progress, grouped by source and listed by date. Th
 - **CAGI (Critical Assessment of Genome Interpretation)** (Biology and medicine): Unchecked (U) in the research.
 - **CAMEO** (Biology and medicine): Unchecked (U) in the research.
 - **Classic CS record tables (sorting networks, TSPLIB, DIMACS coloring, Taillard job shop)** (Computer science): Unchecked (U) in the research, which says each needs its own entry and check.
-- **Code Tables** (Mathematics): Unchecked (U) in the research.
 - **DREAM Challenges** (Biology and medicine): Unchecked (U) in the research, which says few challenges are live.
 - **Equational Theories Project** (Mathematics): Unchecked (U) in the research. It is also a completed project, so it may belong in a design-models note rather than the list.
 - **Kaggle, DrivenData, HeroX and XPRIZE** (Other lists): Unchecked (U) in the research, which says to list individual research-grade competitions rather than whole platforms.

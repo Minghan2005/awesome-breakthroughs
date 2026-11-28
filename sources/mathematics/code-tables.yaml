@@ -1,0 +1,26 @@
+id: code-tables
+name: Code Tables (Markus Grassl)
+url: https://www.codetables.de/main.html
+alt_urls:
+  - https://www.codetables.de/BKLC/index.html
+  - https://www.codetables.de/BKLC/BKLC.php?k=94&n=107&q=4
+maintainer: Markus Grassl
+description: Tables of lower and upper bounds on minimum distance for linear and quantum codes, with constructions or literature references for individual parameters.
+field: mathematics
+subfield: [coding-theory]
+granularity: record-table
+size:
+  as_of: 2026-11-28
+  note: The linear-code interface covers field sizes 2, 3, 4, 5, 7, 8 and 9, with different length limits by field.
+verification: [bound, review]
+verifier_access: none
+status_tracking: per-problem
+submission: [email]
+access: open
+last_checked: 2026-11-28
+lifecycle: slow
+tractability:
+  level: medium
+  rationale: Some parameter sets have a gap between a known construction and an upper bound, and improved constructions can be checked.
+contamination_risk: low
+notes: The linear-code table index lists a last change of 2009-07-09, and the sample query reports last modified 2001-12-17. The home page separately records a 2024-05-24 expansion of the quantum-code tables. The maintainer invites improved codes and corrections by email. The query for length 107 and dimension 94 over GF(4) gives bounds 6 and 8 and a construction for the lower bound.
